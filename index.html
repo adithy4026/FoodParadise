@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Food Paradise</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER AND NAVIGATION BAR -->
+    <header>
+        <p><strong>Food Paradise</strong></p>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#booking">Book a Table</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#location">Location</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HOME SECTION -->
+        <section id="home" class="hero">
+            <h1>Food Paradise</h1>
+            <p>The Taste You Love</p>
+            <h2>Welcome to Food Paradise</h2>
+            <p>
+                Enjoy delicious and authentic South Indian food with us.
+            </p>
+            <P>
+                <a href="#booking" class="button">Book a Table</a>
+            </P>
+        </section>
+
+        <!-- ABOUT US SECTION -->
+        <section id="about">
+            <h2>About Us</h2>
+            <p>
+                Food Paradise is a South Indian restaurant
+                serving delicious and authentic food.
+                We welcome everyone to enjoy our tasty meals.
+            </p>
+        </section>
+
+        <!-- FOOD MENU SECTION -->
+        <section id="menu">
+            <h2>Our Food Menu</h2>
+            <p>Explore our delicious South Indian dishes.</p>
+            <div class="card-container">
+                <div class="card">
+                    <h3>Masala Dosa</h3>
+                    <p class="price">₹60</p>
+                </div>
+                <div class="card">
+                    <h3>Plain Dosa</h3>
+                    <p class="price">₹40</p>
+                </div>
+                <div class="card">
+                    <h3>Idli</h3>
+                    <p class="price">₹30</p>
+                </div>
+                <div class="card">
+                    <h3>Vada</h3>
+                    <p class="price">₹35</p>
+                </div>
+                <div class="card">
+                    <h3>Poori</h3>
+                    <p class="price">₹50</p>
+                </div>
+                <div class="card">
+                    <h3>Pongal</h3>
+                    <p class="price">₹45</p>
+                </div>
+                <div class="card">
+                    <h3>South Indian Meals</h3>
+                    <p class="price">₹100</p>
+                </div>
+                <div class="card">
+                    <h3>Curd Rice</h3>
+                    <p class="price">₹50</p>
+                </div>
+                <div class="card">
+                    <h3>Lemon Rice</h3>
+                    <p class="price">₹50</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPECIAL OFFERS SECTION -->
+        <section id="offers">
+            <h2>Special Offers</h2>
+            <div class="card-container">
+                <div class="card">
+                    <h3>Breakfast Special</h3>
+                    <p>Enjoy delicious breakfast dishes at special prices.</p>
+            </div>
+            <div class="card">
+               <h3>Family Meal Offer</h3>
+                <p>Enjoy a tasty meal with your family.</p>
+            </div>
+            <div class="card">
+                 <h3>Weekend Special</h3>
+                 <p>Celebrate your weekend with delicious South Indian food.</p>
+            </div>
+        </div>
+        </section>
+
+        <!-- FOOD GALLERY SECTION -->
+            <section id="gallery">
+                <h2>Our Food Gallery</h2>
+                <p>Take a look at our delicious food.</p>
+                <div class="gallery-grid">
+                        <figure>
+                            <img src="masala-dosa.jpg" alt="Masala Dosa">
+                            <figcaption>Masala Dosa</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="idli.jpg" alt="Idli">
+                            <figcaption>Idli</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="vada.jpg" alt="Vada">
+                            <figcaption>Vada</figcaption>
+                        </figure>
+                        <figure>
+                            <img src="meals.jpg" alt="South Indian Meals">
+                            <figcaption>South Indian Meals</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+        <!-- TABLE BOOKING SECTION -->
+        <section id="booking">
+            <h2>Book a Table</h2>
+            <p>
+                Fill in the form below to reserve your table.
+                We are open Monday to Saturday, 7:00 AM to 8:00 PM.
+                We are closed on Sunday.
+            </p>
+            <form>
+                <p>
+                    <label for="customer-name">Customer Name:</label>
+                    <input type="text" id="customer-name"
+                           name="customer-name"
+                           placeholder="Enter your full name" required>
+                </p>
+                <p>
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="10-digit phone number"
+                           maxlength="10" required>
+                </p>
+                <p>
+                    <label for="booking-date">Booking Date:</label>
+                    <input type="date" id="booking-date"
+                           name="booking-date" required>
+                </p>
+                <p>
+                    <label for="booking-time">Booking Time:</label>
+                    <input type="time" id="booking-time"
+                           name="booking-time"
+                           min="07:00" max="20:00" required>
+                </p>
+                <p>
+                    <label for="guests">Number of Guests:</label>
+                    <input type="number" id="guests" name="guests"
+                           min="1" max="20" value="2" required>
+                </p>
+                <p>
+                    <label for="requests">Special Requests:</label>
+                    <textarea id="requests" name="requests"
+                              rows="4" cols="40"
+                              placeholder="Example: Birthday celebration, window seat"></textarea>
+                </p>
+                <p>
+                    <button type="submit">Book My Table</button>
+                </p>
+            </form>
+        </section>
+
+        <!-- CUSTOMER REVIEWS SECTION -->
+            <section id="reviews">
+                    <h2>Customer Reviews</h2>
+                    <p>See what our happy customers say about us.</p>
+                    <div class="card-container">
+                        <div class="card">
+                            <h3>Great Dosa!</h3>
+                            <p class="stars">★★★★★</p>
+                            <blockquote>
+                                The masala dosa was crispy and tasty.
+                                The chutney and sambar were fresh.
+                            </blockquote>
+                            <p><strong>Ravi Kumar</strong></p>
+                        </div>
+                        <div class="card">
+                            <h3>Perfect Family Meal</h3>
+                            <p class="stars">★★★★★</p>
+                            <blockquote>
+                                We came with our family for the South Indian meals.
+                                The food was delicious and the service was friendly.
+                            </blockquote>
+                            <p><strong>Priya Sharma</strong></p>
+                        </div>
+                        <div class="card">
+                            <h3>Good Breakfast Place</h3>
+                            <p class="stars">★★★★☆</p>
+                            <blockquote>
+                                Soft idlis and hot vadas in the morning.
+                                A very nice way to start the day.
+                            </blockquote>
+                            <p><strong>Arjun Reddy</strong></p>
+                        </div>
+                    </div>
+                </section>
+
+        <!-- CONTACT US SECTION -->
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>We would love to hear from you. Visit us or get in touch.</p>
+            <h3>Our Address</h3>
+            <address>
+                Food Paradise<br>
+                #198 Austin Town South Road<br>
+                Bangalore, Karnataka<br>
+                PIN: 560047
+            </address>
+            <h3>Phone</h3>
+            <p>
+                <a href="tel:+919886047923">9886047923</a>
+            </p>
+            <h3>Email</h3>
+            <p>
+                <a href="mailto:adithy4026@gmail.com">adithy4026@gmail.com</a>
+            </p>
+            <h3>Opening Hours</h3>
+            <table>
+                <tr>
+                    <th>Day</th>
+                    <th>Opening Time</th>
+                    <th>Closing Time</th>
+                </tr>
+                <tr>
+                    <td>Monday to Saturday</td>
+                    <td>7:00 AM</td>
+                    <td>8:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Sunday</td>
+                    <td onsuspend="2">Closed</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- RESTAURANT LOCATION SECTION -->
+        <section id="location">
+            <h2>Find Us Here</h2>
+            <p>
+                We are located at #198 Austin Town South Road,
+                Bangalore. Come and enjoy fresh South Indian food!
+            </p>
+            <iframe
+                src="https://maps.google.com/maps?q=198+Austin+Town+South+Road+Bangalore+560047&output=embed"
+                width="600"
+                height="400"
+                title="Food Paradise location map"
+                loading="lazy">
+            </iframe>
+            <p>
+                <a href="https://www.google.com/maps/search/?api=1&query=198+Austin+Town+South+Road+Bangalore+560047"
+                   target="_blank" rel="noopener noreferrer">
+                    Open in Google Maps
+                </a>
+            </p>
+        </section>
+    </main>
+
+<!-- FOOTER -->
+        <footer>
+            <p>Food Paradise - The Taste You Love</p>
+            <p>Thank you for visiting us!</p>
+            <p><a href="#home">Back to Top</a></p>
+            <p>&copy; <span id="year">2026</span> Food Paradise. All rights reserved.</p>
+        </footer>
+    
+        <script src="script.js"></script>
+    </body>
+    </html>
